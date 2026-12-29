@@ -5,6 +5,15 @@ const config = {
   roots: ['./src'],
   testMatch: ['**/*.(test|spec).ts'],
 
+  // These cheerio dependencies ship only ES modules, which Jest cannot require() untransformed.
+  transform: {
+    '^.+\\.ts$': 'ts-jest',
+    '^.+\\.js$': ['ts-jest', { tsconfig: { allowJs: true }, diagnostics: false }],
+  },
+  transformIgnorePatterns: [
+    '/node_modules/(?!(.*/)?(css-what|dom-serializer|domelementtype|domhandler|domutils|entities|parse5)/)',
+  ],
+
   silent: true,
   verbose: true,
   bail: true,

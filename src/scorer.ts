@@ -24,10 +24,7 @@ export const scorer = (
   }
 
   // Parse the HTML to iterate on the DOM
-  const $ = load(raw_html, {
-    decodeEntities: true,
-    lowerCaseTags: true,
-  });
+  const $ = load(raw_html);
 
   let score = 0.0;
   const recommendations: IResult['recommendations'] = [];
