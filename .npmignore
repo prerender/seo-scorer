@@ -8,5 +8,6 @@
 _templates
 jest.config.js
 node_modules
+scripts
 src
 tsconfig.build.json
