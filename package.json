@@ -32,7 +32,6 @@
   "dependencies": {
     "cheerio": "^1.0.0-rc.10",
     "franc": "^6.0.0",
-    "htmlparser2": "^7.2.0",
     "stopword": "^2.0.1",
     "tslib": "^2.3.1"
   },
